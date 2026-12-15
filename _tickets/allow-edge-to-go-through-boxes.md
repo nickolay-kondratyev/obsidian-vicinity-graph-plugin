@@ -20,7 +20,7 @@ IF its straightforward into current flow of rendering to add and doesnt explode 
 --------------------------------------------------------------------------------
 
 ONLY if straightforward THEN PLAN: **PLAN**. Lets clarify any gaps that exist for this ticket
-  (if you need to explore code base use cheaper Explore-cheap sub-agent)
+  (if you need to explore code base use cheaper Explore-budget sub-agent)
   ask human any questions that come up that require human decision.
   Finally create detailed plan with requirements of what we want to achieve.
   IF there are multiple tickets that we want to create 

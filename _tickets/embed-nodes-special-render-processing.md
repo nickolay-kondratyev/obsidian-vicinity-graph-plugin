@@ -13,7 +13,7 @@ tags: []
 ---
 
 TASK: **PLAN**. Lets clarify any gaps that exist for this ticket
-  (if you need to explore code base use cheaper Explore-cheap sub-agent)
+  (if you need to explore code base use cheaper Explore-budget sub-agent)
   ask human any questions that come up that require human decision.
   Finally create detailed plan with requirements of what we want to achieve
   and steps of execution and put it into a new ticket 
